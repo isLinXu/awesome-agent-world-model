@@ -248,6 +248,12 @@
 
 | 年份 | 论文 | 作者/机构 | 核心贡献 | 链接 |
 |:-----|:-----|:-----|:-----|:-----|
+| 2026 | **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search** | Kartik Narayan, Tian Cao et al. | Multimodal large language models (MLLMs) are now capable of leveraging external... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.17347) `🤗 HF` |
+| 2026 | **From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking** | Cristian Gutierrez-Gomez, Arnau Ayguade et al. | Design verification is central to hardware development... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.17179) `🤗 HF` |
+| 2026 | **ASSAY: Testing Harness Edits Where the Agent Fails** | Yang Meng, Jiachun Li et al. | Automatic harness evolution improves LLM agents by editing the prompts, tools... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.17171) `🤗 HF` |
+| 2026 | **PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery** | David Fox, Kevin Qinghong Lin et al. | Converting real monocular videos into physically grounded simulations offers a... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.16566) `🤗 HF` |
+| 2026 | **Nanolize Code with Agents** | Yukang Chen, Weian Mao et al. | Modern open-source libraries accumulate years of optional features... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.10354) ⬆26 [🐙 Repo](https://github.com/NVlabs/nanolize) `PwC` |
+| 2026 | **Code Any Shape: Feedforward 3D Program Generation from a Single Image** | Zehan Zheng, Wei Cao et al. | Most 3D shapes are represented as meshes or other dense formats... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.11712) ⬆59 [🐙 Repo](https://github.com/dyfcalid/code-any-shape) `PwC` |
 | 2026 | **SoPhy: Physically Plausible Video Generation via Self-Distillation** | Md Haider Zama, David Romero et al. | Video diffusion models can synthesize visually realistic scenes but often struggle... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.17344) ⬆1 [🐙 Repo](https://github.com/haiderzm/sophy) `🤗 HF` |
 | 2026 | **Consensus-Gated Lateral Prompting for Mathematical Discovery** | Matteo Fischetti | Frontier LLMs can execute deep mathematical reasoning... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.17067) `🤗 HF` |
 | 2026 | **EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents** | Nicholas Kluge Corrêa, Anna Höpfner et al. | Benchmarks for tool-using agents should measure task performance... | [📄 arXiv:CS.AI](https://arxiv.org/abs/2612.16826) ⬆1 `🤗 HF` |
